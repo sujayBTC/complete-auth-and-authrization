@@ -1,0 +1,8 @@
+__pycache__
+app
+bin
+include
+lib
+.env
+lib64
+todogpt.py
