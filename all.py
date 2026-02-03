@@ -126,3 +126,7 @@ def login(data:loginSchema):
 @app.get('/user')
 def giveUserData(data):
     print(data)
+    
+@app.get('/testing')
+def giveUserData(data):
+    print(data)
